@@ -1,0 +1,11 @@
+# Project operating instructions
+
+## Owner policy — GitHub and external backups (2026-12-15)
+
+Applies to all contributors, ChatGPT, Claude, and automation.
+
+- GitHub is the owner's version-controlled project archive and organization system: preserve source code, meaningful results, documentation, provenance, decisions and reproducibility instructions in Git. Do not create redundant backups of a GitHub repository inside GitHub itself (Actions artifacts, Releases, Packages, LFS, or committed repository-wide ZIPs/bundles).
+- If an independent backup is genuinely necessary, prepare it outside GitHub (on the owner's computer or authorized compute/storage infrastructure) for the owner to download and keep offline, or upload it directly to the owner's approved private Google Drive location if access and data-sharing rules permit. Use the existing authorized destination if known; otherwise ask before transferring restricted data or selecting a new destination. Do not use GitHub Actions as a backup staging area.
+- For a full Git backup, prefer a verified mirror/bundle covering all accessible refs and history; include separately any needed Git LFS objects, submodule content, or other non-Git data, and document what is and is not included (e.g. issues, PR discussions, release assets and settings). Record date, repository, commit/ref inventory, SHA-256 checksum, verification/restore instructions and external storage location in a small Markdown manifest in GitHub; never commit credentials or expiring download tokens. Verify the archive and external copy before deleting any temporary source.
+- Do not schedule recurring repository backups, upload duplicate outputs, or create paid usage without the owner's explicit approval. Keep necessary automated validation lightweight and temporary artifacts minimal, normally with one-day retention; preserve unique scientific evidence durably before any cleanup.
+- This policy concerns redundant repository backups, not original scientific data, unique reproducibility evidence, or version-controlled research results. Preserve these in accordance with existing project-specific policies and institutional restrictions; do not delete, relocate or weaken them to save storage. Where a previous instruction requires a duplicate GitHub-hosted backup, this policy supersedes that instruction only.
